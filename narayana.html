@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NARAYANA EDUCATIONAL INSTITUTIONS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container">
+            <h1>NARAYANA</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#details">Course Details</a></li>
+                    <li><a href="#register">Register/Login</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="container home-banner">
+            <h2>Welcome to NARAYANA Website</h2>
+            <p>Explore our courses and start learning today!</p>
+            <div class="banner-image">
+                <!-- Space for banner image -->
+                <img src="NARAYANA.png" alt="Banner Image" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses">
+        <div class="container">
+            <h2>Our Courses</h2>
+            <div class="course-grid">
+                <!-- Course Card -->
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="MPC.png" alt="Course Image">
+                    </div>
+                    <h3>MPC</h3>
+                    <p>Instructor: GOPI KRISHNA</p>
+                    <p>Price: $1000</p>
+                    <p>Rating: 4</p>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="BiPC.png" alt="Course Image">
+                    </div>
+                    <h3>BiPC</h3>
+                    <p>Instructor: LAVANYA</p>
+                    <p>Price: $1200</p>
+                    <p>Rating: 5</p>
+                </div>
+
+                <!-- Add more course cards here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Details Section -->
+    <section id="details">
+        <div class="container">
+            <h2>Course Details</h2>
+            <div class="details-content">
+                <div class="course-description">
+                    <h3>MPC</h3>
+                </div>
+                <div class="instructor-info">
+                    <h4>Instructor: GOPI KRISHNA</h4>
+                    <p>Email: GK@example.com</p>
+                    <p>Experience: 5 years</p>
+                </div>
+                <div class="course-curriculum">
+                    <h4>Curriculum</h4>
+                    <ul>
+                        <li>Module 1: Introduction</li>
+                        <li>Module 2: Basics</li>
+                        <li>Module 3: Advanced Topics</li>
+                    </ul>
+                </div>
+                <p>Duration: 34 weeks</p>
+                <button class="btn">Enroll Now</button>
+            </div>
+        </div>
+         <div class="container">
+            <h2>Course Details</h2>
+            <div class="details-content">
+                <div class="course-description">
+                    <h3>BiPC</h3>
+                </div>
+                <div class="instructor-info">
+                    <h4>Instructor: LAVANYA</h4>
+                    <p>Email: L@example.com</p>
+                    <p>Experience: 7 years</p>
+                </div>
+                <div class="course-curriculum">
+                    <h4>Curriculum</h4>
+                    <ul>
+                        <li>Module 1: Introduction</li>
+                        <li>Module 2: Basics</li>
+                        <li>Module 3: Advanced Topics</li>
+                    </ul>
+                </div>
+                <p>Duration: 40 weeks</p>
+                <button class="btn">Enroll Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Register/Login Section -->
+    <section id="register">
+        <div class="container">
+            <h2>Register / Login</h2>
+            
+            <!-- Registration Form -->
+            <form id="registerForm" onsubmit="return validateRegister()">
+                <h3>Register</h3>
+                <input type="text" id="name" placeholder="Name" required>
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                <button type="submit" class="btn">Register</button>
+            </form>
+
+            <!-- Login Form -->
+            <form id="loginForm" onsubmit="return validateLogin()">
+                <h3>Login</h3>
+                <input type="email" id="loginEmail" placeholder="Email" required>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                <button type="submit" class="btn">Login</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p>Address: 123 HYDERABAD,TELANGANA</p>
+                <p>Email: info@example.com</p>
+                <p>Phone: +1234567890</p>
+            </div>
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Narayana Website. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

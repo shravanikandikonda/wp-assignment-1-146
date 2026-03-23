@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<courses xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:noNamespaceSchemaLocation="narayana.xsd">
+    <course>
+        <title>MPC</title>
+        <instructor>GOPI KRISHNA</instructor>
+        <price>$1000</price>
+        <rating>4</rating>
+    </course>
+
+    <course>
+        <title>BiPC</title>
+        <instructor>LAVANYA</instructor>
+        <price>1200</price>
+        <rating>5</rating>
+    </course>
+</courses>
